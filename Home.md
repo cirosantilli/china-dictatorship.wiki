@@ -1,3 +1,4 @@
+- 2018-06: https://greasyfork.org/zh-CN/scripts/32236-stackoverflow%E5%87%80%E5%8C%96%E5%99%A8
 - 2018-05: a few hits from https://chinadigitaltimes.net but Google cannot find any links
 - 2018-05-20:
   - http://www.1point3acres.com/bbs/forum.php?mod=viewthread&tid=425684&pid=3954113&page=1&extra=#pid3954113
