@@ -1,4 +1,4 @@
-- 2018-06: http://medarc.org/pac.txt | https://web.archive.org/web/20180712094944/http://medarc.org/pac.txt
+- 2018-06: http://medarc.org/pac.txt | https://web.archive.org/web/20180712094944/http://medarc.org/pac.txt puts me along a blacklist containing the likes of asianpiss.com and clearwisdom.net. Awesome.
 - 2018-06: https://greasyfork.org/zh-CN/scripts/32236-stackoverflow%E5%87%80%E5%8C%96%E5%99%A8
 - 2018-05: a few hits from https://chinadigitaltimes.net but Google cannot find any links
 - 2018-05-20:
