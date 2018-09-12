@@ -10,9 +10,11 @@
 - 2018-04-13: traffic peak, but no linkbacks. Many new Chinese followers, but few new stars on this repo, maybe they are afraid to star? Also someone (bot?) subscribed me to a hundred GovDelivery mailing lists, possibly linked? I also blocked an user from on GitHub due to impolite post. Also possibly linked to me posting a link to the FAQ more clearly on my home page recently: https://github.com/cirosantilli/cirosantilli.github.io/commit/f31d1651c0e7fef587e5910ff2dc1e2aba9a5763
 - 2018-03-11: got a large traffic peak (60 vs 10 average), but no linkbacks to match. Likely source: parcerier pinged me at: https://meta.stackoverflow.com/questions/267715/is-stack-overflow-accessible-in-china/267723#comment562812_288497 and I revamped the and FAQ replied with https://meta.stackoverflow.com/questions/267715/is-stack-overflow-accessible-in-china/267723#comment562840_320914 Someone also made: http://archive.is/jcZCA which points to: https://meta.stackoverflow.com/questions/267715/is-stack-overflow-accessible-in-china/267723#comment562810_267723 . This issue was opened that day as well: https://github.com/cirosantilli/china-dictatorship/issues/12
 - 2017-05: https://t.co/AosRq06akz TODO where from.
+- 2017-03-07 https://zhuanlan.zhihu.com/p/25600138 | http://archive.is/DkooN
 - 2017-03 https://sololand.moe/2017/03/06/brain-fucked-user-on-stackoverflow/ ¦ http://web.archive.org/save/https://sololand.moe/2017/03/06/brain-fucked-user-on-stackoverflow/ by https://github.com/brglng/
 - 2016-09 https://www.zhihu.com/question/46957710 | http://archive.is/PVOLd
 - 2015-09-03 Weibo post, now blocked / removed: http://www.weibo.com/2014703917/Cyc1gFt7A . This is the user: http://www.weibo.com/2014703917
     There have also been accesses from http://weibo.cn/sinaurl , but I don't know what that means.
+- 2015-08-18: http://www.zhihu.com/question/34775392 **Deleted**. https://web.archive.org/web/20160219094646/https://www.zhihu.com/question/34775392
 - 2015-08-03 21 visitor Facebook peak, can't find source
 - 2015-6-20 https://www.plurk.com/p/l1jjn4
