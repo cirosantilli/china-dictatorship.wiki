@@ -1,3 +1,4 @@
+- 2018-11: https://www.zhihu.com/question/302738350 http://archive.is/lkQxS
 - 2018-08: https://www.reddit.com/r/CCJ2/comments/93klir/moron_tries_to_dismantle_chinese_government_by | http://archive.is/HtYng Peak of 100 unique visitors / day from base rate of 5 
   - led to: https://lihkg.com/thread/762440/page/1 | http://archive.is/7REOi
 - 2018-07: http://4-ch.net/general/kareha.pl/1531480621/l50 http://web.archive.org/web/20180815081351/http://4-ch.net/general/kareha.pl/1531480621/l50
