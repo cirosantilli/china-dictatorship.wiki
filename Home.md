@@ -4,6 +4,7 @@
 - 2018-07: http://4-ch.net/general/kareha.pl/1531480621/l50 http://web.archive.org/web/20180815081351/http://4-ch.net/general/kareha.pl/1531480621/l50
 - 2018-06: http://medarc.org/pac.txt | https://web.archive.org/web/20180712094944/http://medarc.org/pac.txt puts cirosantilli.com in a blacklist containing the likes of asianpiss.com and clearwisdom.net. Awesome. Then I grepped the main one https://github.com/gfwlist/gfwlist with `while true; do git checkout HEAD~; if ! base64 -d gfwlist.txt | grep -q cirosan; then break; fi; done` and found that I was added in 24a6f6f29e24d1d7eb27946bf51d7a072ddb3e6d Tue Apr 24 2018. That is input data for https://addons.mozilla.org/en-US/firefox/addon/autoproxy/ which turns on a proxy only for certain websites. Therefore that is a definitive list of interesting stuff. I wonder how it is curated.
 - 2018-06: https://greasyfork.org/zh-CN/scripts/32236-stackoverflow%E5%87%80%E5%8C%96%E5%99%A8
+    - https://greasyfork.org/en/scripts/32236-stackoverflow%E5%87%80%E5%8C%96%E5%99%A8 Javasript script to hide my username on SO! Nice.
 - 2018-05: a few hits from https://chinadigitaltimes.net but Google cannot find any links
 - 2018-05-20:
   - http://www.1point3acres.com/bbs/forum.php?mod=viewthread&tid=425684&pid=3954113&page=1&extra=#pid3954113
