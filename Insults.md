@@ -6,3 +6,4 @@
   - https://www.facebook.com/xinyong.w
   - https://github.com/TaceyWong
   - xinyong.wang@qq.com
+  - xinyong.wang@xtalpi.com
