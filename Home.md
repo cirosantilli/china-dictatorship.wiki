@@ -1,3 +1,4 @@
+- 2019-01-10: https://twitter.com/ninoseki/statuses/1083512317952704512 | http://archive.is/vCwep 1300 followers.
 - 2018-11: https://www.zhihu.com/question/302738350 http://archive.is/lkQxS
 - 2018-08: https://www.reddit.com/r/CCJ2/comments/93klir/moron_tries_to_dismantle_chinese_government_by | http://archive.is/HtYng Peak of 100 unique visitors / day from base rate of 5 
   - led to: https://lihkg.com/thread/762440/page/1 | http://archive.is/7REOi
