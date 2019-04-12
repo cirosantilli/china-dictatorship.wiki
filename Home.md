@@ -1,3 +1,4 @@
+- 2019-04-10: twitter gGTYgFulPg https://twitter.com/jnzst/status/1115824398961913857 | gGTYgFcKqG https://twitter.com/jnzst/status/1111395254408613888
 - 2019-03 http://archive.is/ewxqb 如何看待Github Trending上Ciro Santilli的众多开源项目？ https://www.zhihu.com/question/316700162 https://github.com/cirosantilli/x86-bare-metal-examples/wiki
 - 2019-01-10: https://twitter.com/ninoseki/statuses/1083512317952704512 | http://archive.is/vCwep 1300 followers.
 - 2018-11: https://www.zhihu.com/question/302738350 http://archive.is/lkQxS
