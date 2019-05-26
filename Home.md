@@ -1,3 +1,4 @@
+- 2019-05: https://community.riskiq.com/search/pincong.rocks pingcong people deciding if they should ban me? I commented there once: https://pincong.rocks/question/3383 | http://web.archive.org/web/20190413063930/https://pincong.rocks/question/3383 This also suggests that https://en.wikipedia.org/wiki/RiskIQ helps censorship in China
 - 2019-04-10: twitter gGTYgFulPg https://twitter.com/jnzst/status/1115824398961913857 | gGTYgFcKqG https://twitter.com/jnzst/status/1111395254408613888 | http://web.archive.org/web/20190412213001/https://pincong.rocks/question/3383
 - 2019-04-09: https://pincong.rocks/question/3383 | http://web.archive.org/web/20190413063930/https://pincong.rocks/question/3383
 - 2019-03 http://archive.is/ewxqb 如何看待Github Trending上Ciro Santilli的众多开源项目？ https://www.zhihu.com/question/316700162 https://github.com/cirosantilli/x86-bare-metal-examples/wiki
