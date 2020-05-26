@@ -1,3 +1,4 @@
+- 2020-04 https://twitter.com/AdamWon35730872/status/1255670263150194689 http://web.archive.org/save/https://twitter.com/AdamWon35730872/status/1255670263150194689 Adam Wong
 - 2018-11
   - https://stackoverflow.com/review/suggested-edits/21803133
   - "To @Ciro Santilli 新疆改造中心 六四事件 法轮功 : Fuck You,Son of Bitch,去你大爷的，婊子养的"
