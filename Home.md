@@ -1,4 +1,4 @@
-Quick low profile backlinks that I didn't bother adding to repo https://github.com/cirosantilli/china-dictatorship/tree/d0bac122e5332cc25a9c1b213bab77a6140850f0#backlinks
+Quick low profile backlinks that I didn't bother adding to repo https://github.com/cirosantilli/china-dictatorship#backlinks
 
 - 2020-05-14 https://twitter.com/JamesChen2020/status/1272111121885847552 https://t.co/j2SCpPCYR8
 - 2020-05-27 https://redmine.hybrid-technologies.co.jp/ A Japanese software contractor company: https://hybrid-technologies.co.jp/
