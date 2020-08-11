@@ -15,6 +15,7 @@ Insults:
   - https://tellyouwhat.cn/ based on GitHub
   - https://www.zhihu.com/question/374862353/answer/1040936766
   - https://blog.csdn.net/u010098889 contains picture
+  - youtube channel with more high res pics: https://www.youtube.com/channel/UCm2-IPm7trVHAfJ6TDvRniw
 - 2020-04-20 https://twitter.com/AdamWon35730872/status/1255670263150194689 http://web.archive.org/save/https://twitter.com/AdamWon35730872/status/1255670263150194689 Adam Wong
 - 2018-11
   - https://stackoverflow.com/review/suggested-edits/21803133
