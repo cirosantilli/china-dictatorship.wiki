@@ -9,6 +9,11 @@ Quick low profile backlinks that I didn't bother adding to repo https://github.c
 
 Insults:
 
+- 2020-08-11 @CiroSantilli郝海东冠状病六四事件法轮功 给爷爬
+  - https://web.archive.org/web/20200811154723/https://stackoverflow.com/questions/6004073/how-can-i-create-directories-recursively?noredirect=1
+  - https://github.com/HarborZeng based on https://stackoverflow.com/questions/55354612/how-to-turn-a-tf-tensor-to-some-form-that-keras-can-fit
+  - https://tellyouwhat.cn/ based on GitHub
+  - https://www.zhihu.com/question/374862353/answer/1040936766
 - 2020-04-20 https://twitter.com/AdamWon35730872/status/1255670263150194689 http://web.archive.org/save/https://twitter.com/AdamWon35730872/status/1255670263150194689 Adam Wong
 - 2018-11
   - https://stackoverflow.com/review/suggested-edits/21803133
