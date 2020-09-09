@@ -26,3 +26,5 @@ Insults:
   - https://github.com/TaceyWong
   - xinyong.wang@qq.com
   - xinyong.wang@xtalpi.com
+- older 
+  - https://github.com/brglng | https://github.com/cirosantilli/china-dictatorship/issues/42#event-2319426123 | https://github.com/isaacs/github/issues/1570 | http://web.archive.org/web/20190505072320/https://github.com/cirosantilli/china-dictatorship/issues/42
