@@ -1,5 +1,8 @@
 Quick low profile backlinks that I didn't bother adding to repo https://github.com/cirosantilli/china-dictatorship#backlinks
 
+- 2020-09-17 Twitter:
+  - 10 from Ybbj8S08yR
+  - 2 from g9px1oh1Iu
 - 2020-07-05 https://twitter.com/cirosantilli2/status/1279334654546530305 U7DiBjQqMj
 - 2020-05-14 https://twitter.com/JamesChen2020/status/1272111121885847552 https://t.co/j2SCpPCYR8
 - 2020-05-27 https://redmine.hybrid-technologies.co.jp/ A Japanese software contractor company: https://hybrid-technologies.co.jp/
