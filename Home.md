@@ -1,7 +1,6 @@
 Quick low profile backlinks that I didn't bother adding to repo https://github.com/cirosantilli/china-dictatorship#backlinks
 
 - 2020-09-17 Twitter:
-  - 10 from Ybbj8S08yR
   - 2 from g9px1oh1Iu
 - 2020-07-05 https://twitter.com/cirosantilli2/status/1279334654546530305 U7DiBjQqMj
 - 2020-05-14 https://twitter.com/JamesChen2020/status/1272111121885847552 j2SCpPCYR8
@@ -19,7 +18,7 @@ Insults:
   - https://www.zhihu.com/question/374862353/answer/1040936766
   - https://blog.csdn.net/u010098889 contains picture
   - youtube channel with more high res pics: https://www.youtube.com/channel/UCm2-IPm7trVHAfJ6TDvRniw
-- 2020-04-20 https://twitter.com/AdamWon35730872/status/1255670263150194689 http://web.archive.org/save/https://twitter.com/AdamWon35730872/status/1255670263150194689 Adam Wong
+- 2020-04-20 https://twitter.com/AdamWon35730872/status/1255670263150194689 https://t.co/Ybbj8S08y http://web.archive.org/save/https://twitter.com/AdamWon35730872/status/1255670263150194689 Adam Wong
 - 2018-11
   - https://stackoverflow.com/review/suggested-edits/21803133
   - "To @Ciro Santilli 新疆改造中心 六四事件 法轮功 : Fuck You,Son of Bitch,去你大爷的，婊子养的"
