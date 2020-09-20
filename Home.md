@@ -1,6 +1,6 @@
 Quick low profile backlinks that I didn't bother adding to repo https://github.com/cirosantilli/china-dictatorship#backlinks
 
-- 2020-09-20 https://www.youtube.com/watch?v=HWQNFTHkV-I comment by https://www.youtube.com/channel/UCQs_rI3Di4CMlUszaJNeH2g "I was ordered by the Chinese government to inform you that the democratic party of China isn't amused with your online behavior. If this continues we will send our special forces, be warned."
+- 2020-09-20 https://www.youtube.com/watch?v=HWQNFTHkV-I comment by "Jesus Kristus" https://www.youtube.com/channel/UCQs_rI3Di4CMlUszaJNeH2g "I was ordered by the Chinese government to inform you that the democratic party of China isn't amused with your online behavior. If this continues we will send our special forces, be warned."
 - 2020-09-17 Twitter:
   - 2 from g9px1oh1Iu
 - 2020-07-05 https://twitter.com/cirosantilli2/status/1279334654546530305 U7DiBjQqMj
