@@ -1,8 +1,7 @@
 Quick low profile backlinks that I didn't bother adding to repo https://github.com/cirosantilli/china-dictatorship#backlinks
 
 - 2020-09-20 https://www.youtube.com/watch?v=HWQNFTHkV-I comment by "Jesus Kristus" https://www.youtube.com/channel/UCQs_rI3Di4CMlUszaJNeH2g "I was ordered by the Chinese government to inform you that the democratic party of China isn't amused with your online behavior. If this continues we will send our special forces, be warned."
-- 2020-09-17 Twitter:
-  - 2 from g9px1oh1Iu
+- 2020-09-16 https://twitter.com/bullinacave/status/1306263640379723777 g9px1oh1Iu and same user made several other idential posts in reply to some news Tweets. Content: "bullshit, we all "have" covid, it's a plot to ensnare everyone into taking the killer vaccine., CCP China wants to suck you off.. | Which mask will I wear smoke or mirrors? "Are my symptoms related to COVID-19, or the wildfire smoke?" Censored on Tik-tok"
 - 2020-07-05 https://twitter.com/cirosantilli2/status/1279334654546530305 U7DiBjQqMj
 - 2020-05-14 https://twitter.com/JamesChen2020/status/1272111121885847552 j2SCpPCYR8
 - 2020-05-27 https://redmine.hybrid-technologies.co.jp/ A Japanese software contractor company: https://hybrid-technologies.co.jp/
