@@ -11,6 +11,7 @@ Quick low profile backlinks that I didn't bother adding to repo https://github.c
 - 2020-05-27 https://redmine.hybrid-technologies.co.jp/ A Japanese software contractor company: https://hybrid-technologies.co.jp/
 - 2020-05-08 https://news.ycombinator.com/item?id=23111704
 - 2020-04-28 https://www.reddit.com/r/fucktheccp/comments/g9g19g/chinese_internet_users_who_uploaded_coronavirus/fotoke3/
+- 2020-03-17 https://www.facebook.com/csuser.hsu.1/posts/121625946104327 "有心人整理的好東西 小粉紅們不要看喔" by "Tiger Winnie", a friend from Taiwan most likely by the name
 - 2019-12-07 https://twitter.com/kumar_abhirup/status/1203202728341594112 https://t.co/4ivw9m9ZJZ "MOST DANGEROUS GITHUB PROFILE YOU WILL EVER GET TO SEE IN YOUR LIFE**". Ciro really liked the sound of that.
 
 Insults:
