@@ -8,6 +8,16 @@ Quick low profile backlinks that I didn't bother adding to repo https://github.c
   but likely full page cache is blacklisted and not available.
 
   https://boards.4channel.org/vt/ is a Vtubber sub, so possibly started by CrunkLord after recent comment at: https://git.kiwifarms.net/CrunkLord420/chainboard/issues/1#issuecomment-23 Ciro would also like to know WTF pixiv has so many wumaos.
+
+  https://archive.nyafuu.org/vt/thread/1283310/ asks about heir incomprehensible 5 slang words which most comments are made entirely of. Comments with a brain include:
+
+  > This is a Chink LARPing. You can tell by the broken Japanese and the fact that they just typed an English word like chinks do instead of substituting it with katakana. Typical Chink behavior, like when they made all those Holo impersonation accounts.
+
+  definition of LARP: https://en.wikipedia.org/wiki/Live_action_role-playing_game
+
+  > The fuck's all this? Apparently that repository is some guy who thinks he can take down the CCP by attacking websites they censor and therefore making censorship more expensive until they just stop doing it or something. And some Chinese drone is telling to stop by impersonating a small Japanese vtuber that streams on Bilibili? Is that what's going on? How did you even get into this rabbit hole, OP?
+
+  non-programmers don't understand what Stack Overflow is :-)
 - 2021-03-08 https://us3124.scholar.eu.org to GitHub repo. Redirects to: https://www.library.ac.cn/ip.html?f=us3124 which is a 403 "Your IP is not allowed to visit this site.
 This site is only available in Mainland China." The about of the blog leads to another domain: https://www.virtual.hk/author/ircli but both seem to be mirrors. The website is a Wordpress which contain images of certain plants under a microscope, and "ircli" is the author's username.
 - 2021-02-26 http://kiwifarms.net/threads/i-got-banned-from-github.85618/ but it currently leads to "You do not have permission to view this page or perform this action." 85619 is the last thread that exists (also not visible (edit: it because visible, but 85618 still isn't)). So presumably these have been posted on https://kiwifarms.net/forums/prospering-grounds.92/ before they become public. This was triggered by Ciro commenting at https://git.kiwifarms.net/CrunkLord420/chainboard/issues/1 after CrunkLord420 created a mirror of china-dictatorship at: https://git.kiwifarms.net/CrunkLord420/china-dictatorship so presumably CrunkLord420 is the author
