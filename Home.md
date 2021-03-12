@@ -1,13 +1,10 @@
 Quick low profile backlinks that I didn't bother adding to repo https://github.com/cirosantilli/china-dictatorship#backlinks
 
-- 2021-03-12 https://boards.4channel.org/vt/thread/1403290/really-makes-you Did not see it in time for direct archive. Google search snippet reads:
-
-  > /vt/ - really makes you - Virtual YouTubers - 4chanboards.4channel.org › thread › really-makes-you
-1 day ago — >>1403326. Japanese vtuber angry about anti-china stuff https://github.com/cirosantilli/china-dictatorship/issues/171 please ogey my rrat please. >> Anonymous
-
-  but likely full page cache is blacklisted and not available.
+- 2021-03-12 https://boards.4channel.org/vt/thread/1403290/really-makes-you archived at: https://archive.nyafuu.org/vt/thread/1403290 Did not see it in time for direct archive.
 
   https://boards.4channel.org/vt/ is a Vtubber sub, so possibly started by CrunkLord after recent comment at: https://git.kiwifarms.net/CrunkLord420/chainboard/issues/1#issuecomment-23 Ciro would also like to know WTF pixiv has so many wumaos.
+
+  The title is "really makes you" and it links to https://github.com/cirosantilli/china-dictatorship/issues/171 with a screenshot.
 
   https://archive.nyafuu.org/vt/thread/1283310/ asks about heir incomprehensible 5 slang words which most comments are made entirely of. Comments with a brain include:
 
