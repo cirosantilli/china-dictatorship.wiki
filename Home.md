@@ -1,5 +1,13 @@
 Quick low profile backlinks that I didn't bother adding to repo https://github.com/cirosantilli/china-dictatorship#backlinks
 
+- 2021-03-12 https://boards.4channel.org/vt/thread/1403290/really-makes-you Did not see it in time for direct archive. Google search snippet reads:
+
+  > /vt/ - really makes you - Virtual YouTubers - 4chanboards.4channel.org › thread › really-makes-you
+1 day ago — >>1403326. Japanese vtuber angry about anti-china stuff https://github.com/cirosantilli/china-dictatorship/issues/171 please ogey my rrat please. >> Anonymous
+
+  but likely full page cache is blacklisted and not available.
+
+  https://boards.4channel.org/vt/ is a Vtubber sub, so possibly started by CrunkLord after recent comment at: https://git.kiwifarms.net/CrunkLord420/chainboard/issues/1#issuecomment-23 Ciro would also like to know WTF pixiv has so many wumaos.
 - 2021-03-08 https://us3124.scholar.eu.org to GitHub repo. Redirects to: https://www.library.ac.cn/ip.html?f=us3124 which is a 403 "Your IP is not allowed to visit this site.
 This site is only available in Mainland China." The about of the blog leads to another domain: https://www.virtual.hk/author/ircli but both seem to be mirrors. The website is a Wordpress which contain images of certain plants under a microscope, and "ircli" is the author's username.
 - 2021-02-26 http://kiwifarms.net/threads/i-got-banned-from-github.85618/ but it currently leads to "You do not have permission to view this page or perform this action." 85619 is the last thread that exists (also not visible (edit: it because visible, but 85618 still isn't)). So presumably these have been posted on https://kiwifarms.net/forums/prospering-grounds.92/ before they become public. This was triggered by Ciro commenting at https://git.kiwifarms.net/CrunkLord420/chainboard/issues/1 after CrunkLord420 created a mirror of china-dictatorship at: https://git.kiwifarms.net/CrunkLord420/china-dictatorship so presumably CrunkLord420 is the author
