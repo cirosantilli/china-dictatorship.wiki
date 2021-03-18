@@ -1,6 +1,6 @@
 Quick low profile backlinks that I didn't bother adding to repo https://github.com/cirosantilli/china-dictatorship#backlinks
 
-- 2021-03-18 https://twitter.com/Dogbert_Catbert/status/1372351200163631108 by an anonymous pro freedom of speech republican
+- 2021-03-18 https://twitter.com/Dogbert_Catbert/status/1372351200163631108 by an anonymous pro freedom of speech anti-CCP republican
 - 2021-03-12 https://boards.4channel.org/vt/thread/1403290/really-makes-you archived at: https://archive.nyafuu.org/vt/thread/1403290 Did not see it in time for direct archive.
 
   https://boards.4channel.org/vt/ is a Vtubber sub, so possibly started by CrunkLord after recent comment at: https://git.kiwifarms.net/CrunkLord420/chainboard/issues/1#issuecomment-23 Ciro would also like to know WTF pixiv has so many wumaos.
