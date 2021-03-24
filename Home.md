@@ -1,6 +1,11 @@
 Quick low profile backlinks that I didn't bother adding to repo https://github.com/cirosantilli/china-dictatorship#backlinks
 
-- 2021-03-23 https://my.cscglobal.com/ to cirosantilli.com/china-dictatorship another compliance company, previous https://cms.securimate.com hits come to mind.
+- 2021-03-23 https://my.cscglobal.com/ to cirosantilli.com/china-dictatorship another compliance company, previous https://cms.securimate.com hits come to mind. China related articles:
+  - https://www.cscglobal.com/service/webinar/china-web-policies/ talks mostly about ICP licenses
+  - https://www.cscglobal.com/service/webinar/china-ngo-law/
+  - https://www.businesswire.com/news/home/20200728005641/en/CSC-Becomes-First-Foreign-Owned-Company-to-Receive-Domain-Registrar-License-in-China this company has some serious weight with Chinese regulators!
+  - https://www.cscglobal.com/cscglobal/pdfs/DBS/CSC-Your-Brand-Secured.pdf features Jayce Yeo, and mentions social media management
+  - https://medium.com/@hackermaderas/the-beginning-of-one-hackers-thoroughly-referenced-evidenced-osint-investigation-of-clearview-ai-1aa2e9109492 has a technical analysis that points that CSC has links to Clearview AI, and seem to be front-companies
 - 2021-03-21 https://blog.daum.net/indipekr/550 daum.net is a Korean portal. daum is an one of those old style web portals that lived for much longer in Asia: https://en.wikipedia.org/wiki/Daum_(web_portal) and at some point they added blogs. `indiepekr` is the username of the anonymous blog owner. They link to a few other blog posts about Chinese economic influence in Korea. The formatting of that site is insane, quite interesting. Google translate of their comment about this repo:
 
   > It would be nice to look at the data below. Since it is a place with a vast amount of data, it will be impossible to look at it at once, but I hope that it will be an opportunity to properly judge the dictatorship of the Chinese Communist Party by looking at it one by one every time.
