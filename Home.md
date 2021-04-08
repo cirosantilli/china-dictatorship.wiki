@@ -1,5 +1,8 @@
 Quick low profile backlinks that I didn't bother adding to repo https://github.com/cirosantilli/china-dictatorship#backlinks
 
+- 2021-04-08 after updating LinkedIn profile, got profile views from the following companies:
+  - https://www.linkedin.com/company/weber-shandwick/about/ Weber Shandwick Public Relations & Communications https://en.wikipedia.org/wiki/Weber_Shandwick They specifically have a .cn website as well: http://www.webershandwick.cn/?lang=en "Managing activist campaigns" specifically mentions "Managing activist campaigns". Their VP, Corporate Communications, Terri Liu (刘朝晖) is ex-Xinhua News... https://www.linkedin.com/in/terri-liu-7921a167/?originalSubdomain=cn
+  - https://www.linkedin.com/company/prsa/
 - 2021-03-21 https://blog.daum.net/indipekr/550 daum.net is a Korean portal. daum is an one of those old style web portals that lived for much longer in Asia: https://en.wikipedia.org/wiki/Daum_(web_portal) and at some point they added blogs. `indiepekr` is the username of the anonymous blog owner. They link to a few other blog posts about Chinese economic influence in Korea. The formatting of that site is insane, quite interesting. Google translate of their comment about this repo:
 
   > It would be nice to look at the data below. Since it is a place with a vast amount of data, it will be impossible to look at it at once, but I hope that it will be an opportunity to properly judge the dictatorship of the Chinese Communist Party by looking at it one by one every time.
